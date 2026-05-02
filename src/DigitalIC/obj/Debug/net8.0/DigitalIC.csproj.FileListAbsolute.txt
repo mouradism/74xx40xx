@@ -1,0 +1,11 @@
+C:\Users\taha\Desktop\74xx40xx\src\DigitalIC\bin\Debug\net8.0\DigitalIC.deps.json
+C:\Users\taha\Desktop\74xx40xx\src\DigitalIC\bin\Debug\net8.0\DigitalIC.dll
+C:\Users\taha\Desktop\74xx40xx\src\DigitalIC\bin\Debug\net8.0\DigitalIC.pdb
+C:\Users\taha\Desktop\74xx40xx\src\DigitalIC\obj\Debug\net8.0\DigitalIC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\taha\Desktop\74xx40xx\src\DigitalIC\obj\Debug\net8.0\DigitalIC.AssemblyInfoInputs.cache
+C:\Users\taha\Desktop\74xx40xx\src\DigitalIC\obj\Debug\net8.0\DigitalIC.AssemblyInfo.cs
+C:\Users\taha\Desktop\74xx40xx\src\DigitalIC\obj\Debug\net8.0\DigitalIC.csproj.CoreCompileInputs.cache
+C:\Users\taha\Desktop\74xx40xx\src\DigitalIC\obj\Debug\net8.0\DigitalIC.dll
+C:\Users\taha\Desktop\74xx40xx\src\DigitalIC\obj\Debug\net8.0\refint\DigitalIC.dll
+C:\Users\taha\Desktop\74xx40xx\src\DigitalIC\obj\Debug\net8.0\DigitalIC.pdb
+C:\Users\taha\Desktop\74xx40xx\src\DigitalIC\obj\Debug\net8.0\ref\DigitalIC.dll
